@@ -53,7 +53,7 @@ Create a new BlockchainParser instance:
     
     ...
     
-    private IEnumerable<BlockchainFile> GetBlockchainFiles2()
+    private IEnumerable<BlockchainFile> GetBlockchainFiles()
     {
         foreach (/* A loop of some kind where you get access to the content of blockchain files */)
         {
