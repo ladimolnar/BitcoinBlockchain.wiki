@@ -5,7 +5,8 @@ There are few very simple steps that you need to follow in order to use the Bitc
    `    using BitcoinBlockchain.Data;`   
    `    using BitcoinBlockchain.Parser;`
 3. Create a new BlockchainParser instance by using one of its three constructors. 
-4. Invoke BlockchainParser’s method ParseBlockchain. This will return an IEnumerable of “block” instances. Each of these instances will contain data in POCO classes that you can consume. 
+4. Invoke BlockchainParser’s method ParseBlockchain. This will return an IEnumerable of “BitcoinBlockchain.Data.Block” instances. Each of these instances will contain data in POCO classes that you can consume. Once enumerated to you the parser will not change the content of those classes.  
+All classes in the BitcoinBlockchain namespaces are documented using XAML comments that you can access in Visual Studio.
 
 Here are three usage scenarios that correspond to the three available constructors of class BlockchainParser.
 
