@@ -1,8 +1,46 @@
-There are only two operations that you need to do when using the BitcoinBlockchain library.
+There are few very simple steps that you need to follow in order to use the BitcoinBlockchain library.
 
-1. Create a new BlockchainParser instance by using one of its three constructors. 
-2. Invoke BlockchainParser’s method ParseBlockchain. This will return an IEnumerable of “block” instances. Each of these instances will contain data in POCO classes that you can consume. 
+1. Reference the BitcoinBlockchain library in your project. The library is available as a NuGet package. Search for Id: BitcoinBlockchain or visit its NuGet page [here](https://www.nuget.org/packages/BitcoinBlockchain/).
+2. Add include statements with the BitcoinBlockchain namespaces as needed. There are two available namespaces:  
+   `    using BitcoinBlockchain.Data;`   
+   `    using BitcoinBlockchain.Parser;`
+3. Create a new BlockchainParser instance by using one of its three constructors. 
+4. Invoke BlockchainParser’s method ParseBlockchain. This will return an IEnumerable of “block” instances. Each of these instances will contain data in POCO classes that you can consume. 
 
 Here are three usage scenarios that correspond to the three available constructors of class BlockchainParser.
+
+###Parse the entire blockchain from physical files
+
+Create a new BlockchainParser instance:  
+  
+    string pathToBlockchain = @"C:\Users\MyUserName\AppData\Roaming\Bitcoin\blocks";  
+    IBlockchainParser blockchainParser = new BlockchainParser(pathToBlockchain);  
+
+Then enumerate over the result of the parsing:  
+
+    foreach (Block block in blockchainParser.ParseBlockchain())  
+    {  
+        // Do something with block.  
+    }  
+
+Note that the BitcoinBlockchain library makes certain assumption about how the blockchain files are named. If that is not the case the constructor will throw an exception complaining that the files found on the file system do not conform with certain rules. Basically the blockchain folder must contain files named with the pattern "blkxxxxx.dat", starting from "blk00000.dat" and with no gaps in the numeric section. If for whatever reason is not the case you need to either rename the blockchain files or use a different constructor.
+
+###Parse the blockchain from physical files starting from a certain file
+
+This is useful in scenarios where the application using the BitcoinBlockchain library has an “incremental mode”. Suppose your application already processed the blockchain files in a session. After a while, the last blockchain file accumulates more blocks or maybe one or more new blockchain files are created. You can instantiate a BlockchainParser object and instruct it to parse the blockchain starting from a given file. Typically, in this situation, part of the first block file was already processed in the previous session of your application. You must be aware that enumerating the parsing results will provide you with blocks that you already parsed previously. If that matters for your application you will have to account for it. 
+
+The same rules mentioned before regarding the naming of the blockchain files apply here.  
+Create a new BlockchainParser instance:  
+
+    string pathToBlockchain = @"C:\Users\MyUserName\AppData\Roaming\Bitcoin\blocks";
+    string firstFile = "blk00010.dat";
+    IBlockchainParser blockchainParser = new BlockchainParser(pathToBlockchain, firstFile);
+
+Then enumerate over the result of the parsing:
+
+    foreach (Block block in blockchainParser.ParseBlockchain())
+    {
+        // Do something with block.
+    }
 
 
