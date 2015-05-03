@@ -78,10 +78,12 @@ Then enumerate over the result of the parsing:
 
 Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, not accounting for stale blocks could lead to incorrect results. The parser has no way to know that a block is stale when it encounters it. It will enumerate it to you and you will have the chance to detect the stale blocks once the parsing of all blocks is complete. 
 
-See:  
-https://bitcoin.org/en/glossary/stale-block  
-https://bitcoin.org/en/developer-guide#orphan-blocks  
-http://bitcoin.stackexchange.com/questions/5859/what-are-orphaned-and-stale-blocks  
+More about stale and orphan blocks:  
+* https://bitcoin.org/en/developer-guide#orphan-blocks  
+* https://bitcoin.org/en/glossary/orphan-block  
+* https://bitcoin.org/en/glossary/stale-block  
+* http://bitcoin.stackexchange.com/questions/5859/what-are-orphaned-and-stale-blocks
+
 
 
 
