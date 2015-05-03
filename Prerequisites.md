@@ -1,9 +1,9 @@
 To use the functionality provided by the BitcoinBlockchain library, the application using it must have access to blockchain data files like those maintained by the [Bitcoin Core client](https://bitcoin.org/en/download). Other Bitcoin clients like [Armory](https://bitcoinarmory.com/) also use Bitcoin Core under the hood and with those clients you will also have access to the blockchain data files.
 
 By default, the blockchain data files are stored by Bitcoin Core at:  
-%appdata%\Bitcoin\blocks  
+    `%appdata%\Bitcoin\blocks`  
 On Windows 7 and later that is:  
-C:\Users\user_name\AppData\Roaming\Bitcoin\blocks
+    `C:\Users\user_name\AppData\Roaming\Bitcoin\blocks`
 
 The BitcoinBlockchain library does not have any dependencies on Bitcoin Core or any other Bitcoin client. It only needs access to the data contained in the blockchain files produced by Bitcoin Core. You can copy those files, move them on a different system and access them from there. 
 
