@@ -43,4 +43,34 @@ Then enumerate over the result of the parsing:
         // Do something with block.
     }
 
+###Parse the blockchain from stream
+
+If you have access to the content of the blockchain in ways other than physical files you can instantiate a BlockchainParser providing it with streams. You can also use this method if for whatever reason the blockchain files are not named the way BlockchainParser expects.  
+
+Create a new BlockchainParser instance:  
+
+    IBlockchainParser blockchainParser = new BlockchainParser(GetBlockchainFiles());
+    
+    ...
+    
+    private IEnumerable<BlockchainFile> GetBlockchainFiles2()
+    {
+        foreach (/* A loop of some kind where you get access to the content of blockchain files */)
+        {
+            string fileName = "This is only for identification purpose";
+            using (BinaryReader binaryReader = /* Get a binary reader with the content expected in a blockchain file */)
+            {
+                yield return new BlockchainFile(fileName, binaryReader);
+            }
+        }
+    }
+
+Then enumerate over the result of the parsing:
+
+    IBlockchainParser blockchainParser = new BlockchainParser(GetBlockchainFiles());
+
+    foreach (Block block in blockchainParser.ParseBlockchain())
+    {
+        // Do something with block.
+    }
 
