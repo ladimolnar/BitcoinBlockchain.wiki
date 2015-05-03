@@ -7,7 +7,7 @@ When using the BitcoinBlockchain library you will process blocks returned as an 
 
 An instance of type BitcoinBlockchain.Data.Block holds information about all its transactions, inputs and outputs and it can use a lot of memory. The share number of the blocks that will be enumerated to you will take time to process. To improve both the memory footprint of your application as well as its speed consider these ideas:
 
-1. Try to make sure that after you process a block, you do not keep it around in memory. For example do not simply collect all instances of type BitcoinBlockchain.Data.Block in a list. That would consume huge amounts of memory.
+1. Make sure that after you process a block, you do not keep it around in memory. For example do not simply collect all instances of type BitcoinBlockchain.Data.Block in a list. That would consume huge amounts of memory.
 
 2. If during processing you need to store so much data that you expect to exceed 2 GB of memory, make sure that you build your application for the x64 configuration.
 
