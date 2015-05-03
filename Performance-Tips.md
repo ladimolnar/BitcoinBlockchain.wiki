@@ -1,1 +1,17 @@
-Performance Tips
+Performance tips
+
+When using the BitcoinBlockchain library you will process blocks returned as an enumeration by a call to BlockchainParser.ParseBlockchain():
+
+    foreach (BitcoinBlockchain.Data.Block block in blockchainParser.ParseBlockchain())  
+    {  
+        // Do something with block.  
+    }  
+
+An instance of type BitcoinBlockchain.Data.Block holds information about all its transactions, inputs and outputs and it can use a lot of memory. The share number of the blocks that will be enumerated to you will take time. To improve both the memory footprint of your application as well as its speed consider these ideas:
+
+1. Try to make sure that after you process a block, you do not keep it around in memory. For example do not simply collect all instances of type BitcoinBlockchain.Data.Block in a list. That would consume huge amounts of memory.
+
+2. If during processing you need to store so much data that you expect to exceed 2 GB of memory, make sure that you build your application for the x64 configuration.
+
+3. To improve the performance of your application you may want to dispatch the processing of a block on a background thread. If you do that however you need to account for the fact that multiple blocks will be processed concurrently. You have to be prepared to deal with various multi-threading aspects. For example a transaction input may end up being processed before the output it links to. You may want to consider a hybrid approach where some of the processing for a block is done on the main thread and some of the processing is dispatched on a background thread.
+
