@@ -76,7 +76,7 @@ Then enumerate over the result of the parsing:
 
 ###Stale Blocks
 
-Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, including the stale blocks in your processing could lead to incorrect results. Detecting stale blocks is not facilitated by the parser, you will have to do that on your own.
+Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, not accounting for stale blocks could lead to incorrect results. The parser has no way to know that a block is stale when it encounters it. It will enumerate it to you and you will have the chance to detect the stale blocks once the parsing of all blocks is complete. 
 
 See:  
 https://bitcoin.org/en/glossary/stale-block  
