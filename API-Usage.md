@@ -55,9 +55,9 @@ Create a new BlockchainParser instance:
     
     private IEnumerable<BlockchainFile> GetBlockchainFiles()
     {
-        foreach (/* A loop of some kind where you get access to the content of blockchain files */)
+        foreach (/* A loop of some kind where you get access to the content of the blockchain files */)
         {
-            string fileName = "This is only for identification purpose";
+            string fileName = "This is only for identification purposes";
             using (BinaryReader binaryReader = /* Get a binary reader with the content expected in a blockchain file */)
             {
                 yield return new BlockchainFile(fileName, binaryReader);
