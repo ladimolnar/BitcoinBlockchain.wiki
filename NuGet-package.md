@@ -1,4 +1,4 @@
-The BitcoinBlockchain](https://www.nuget.org/packages/BitcoinBlockchain/) library is available as a NuGet package. 
+The [BitcoinBlockchain](https://www.nuget.org/packages/BitcoinBlockchain/) library is available as a NuGet package. 
 
 Package Id: BitcoinBlockchain 
 
