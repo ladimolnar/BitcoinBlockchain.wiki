@@ -6,6 +6,6 @@ BitcoinBlockchain is a .NET Class Library that provides parsing functionality ov
 
 [[Performance Tips|Performance Tips]]
 
-[[NuGet package|NuGet package]]
+[[NuGet Package|NuGet Package]]
 
 [[External Links|External Links]]
