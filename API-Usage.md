@@ -43,9 +43,9 @@ Then enumerate over the result of the parsing:
         // Do something with block.
     }
 
-###Parse the blockchain from stream
+###Parse the blockchain from a stream
 
-If you have access to the content of the blockchain in ways other than physical files you can instantiate a BlockchainParser providing it with streams. You can also use this method if for whatever reason the blockchain files are not named the way BlockchainParser expects.  
+If you have access to the content of the blockchain in ways other than physical files you can create a BlockchainParser instance and provide it with streams. You can also use this method if for whatever reason the blockchain files are not named the way BlockchainParser expects.  
 
 Create a new BlockchainParser instance:  
 
