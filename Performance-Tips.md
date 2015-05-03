@@ -1,5 +1,3 @@
-Performance tips
-
 When using the BitcoinBlockchain library you will process blocks returned as an enumeration by a call to BlockchainParser.ParseBlockchain():
 
     foreach (BitcoinBlockchain.Data.Block block in blockchainParser.ParseBlockchain())  
