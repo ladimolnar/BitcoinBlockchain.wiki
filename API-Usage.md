@@ -33,7 +33,7 @@ The same rules mentioned before regarding the naming of the blockchain files app
 Create a new BlockchainParser instance:  
 
     string pathToBlockchain = @"C:\Users\MyUserName\AppData\Roaming\Bitcoin\blocks";
-    string firstFile = "blk00010.dat";
+    string firstFile = "blk00123.dat";
     IBlockchainParser blockchainParser = new BlockchainParser(pathToBlockchain, firstFile);
 
 Then enumerate over the result of the parsing:
