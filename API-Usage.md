@@ -81,10 +81,6 @@ Make sure that you are aware of the concept of stale blocks. Depending on what y
 
 More about stale and orphan blocks:  
 * https://bitcoin.org/en/developer-guide#orphan-blocks  
-* https://bitcoin.org/en/glossary/orphan-block  
 * https://bitcoin.org/en/glossary/stale-block  
+* https://bitcoin.org/en/glossary/orphan-block  
 * http://bitcoin.stackexchange.com/questions/5859/what-are-orphaned-and-stale-blocks
-
-
-
-
