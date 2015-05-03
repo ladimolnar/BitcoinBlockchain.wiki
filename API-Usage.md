@@ -74,3 +74,14 @@ Then enumerate over the result of the parsing:
         // Do something with block.
     }
 
+###Stale Blocks
+
+Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, including the stale blocks in your processing could lead to incorrect results. Detecting stale blocks is not facilitated by the parser, you will have to do that on your own.
+
+See:  
+https://bitcoin.org/en/glossary/stale-block  
+https://bitcoin.org/en/developer-guide#orphan-blocks  
+http://bitcoin.stackexchange.com/questions/5859/what-are-orphaned-and-stale-blocks  
+
+
+
