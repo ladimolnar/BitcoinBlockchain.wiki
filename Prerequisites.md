@@ -7,7 +7,7 @@ C:\Users\user_name\AppData\Roaming\Bitcoin\blocks
 
 The BitcoinBlockchain library does not have any dependencies on Bitcoin Core or any other Bitcoin client. It only needs access to the data contained in the blockchain files produced by Bitcoin Core. You can copy those files, move them on a different system and access them from there. 
 
-The BitcoinBlockchain library can also be used without the access to the physical blockchain files as long as you have can provide binary streams each containing blockchain data in a format identical to that of a blockchain file. You can write a client that downloads the blockchain over the Internet or a network and feed that data into the BitcoinBlockchain API. 
+The BitcoinBlockchain library can also be used without the access to the physical blockchain files as long as you can provide binary streams each containing blockchain data in a format identical to that of a blockchain file. You can write a client that downloads the blockchain over the Internet or a network and feed that data into the BitcoinBlockchain API. 
 
 To get more information on the format of the Blockchain files see:  
 https://bitcoin.org/en/developer-guide#block-chain  
