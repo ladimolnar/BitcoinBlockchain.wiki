@@ -6,7 +6,7 @@ Here is a list with links that you may find useful:
 [The blockchain as explained on Bitcoin wiki](https://en.bitcoin.it/wiki/Block_chain)  
 [The block as explained on Bitcoin wiki](https://en.bitcoin.it/wiki/Block)  
 [The transaction as explained on Bitcoin wiki](https://en.bitcoin.it/wiki/Transactions)  
-[Armory](https://bitcoinarmory.com/)  
+[The Armory client](https://bitcoinarmory.com/)  
 
 A few links about orphan and stale blocks:
 * https://bitcoin.org/en/developer-guide#orphan-blocks  
