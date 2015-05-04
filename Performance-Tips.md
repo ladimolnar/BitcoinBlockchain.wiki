@@ -5,7 +5,7 @@ When using the BitcoinBlockchain library you will process blocks returned as an 
         // Do something with block.  
     }  
 
-An instance of type BitcoinBlockchain.Data.Block holds information about all its transactions, inputs and outputs and it can use a lot of memory. The share number of the blocks that will be enumerated to you will take time to process. To improve both the memory footprint of your application as well as its speed consider these ideas:
+An instance of type BitcoinBlockchain.Data.Block holds information about all the transactions, inputs and outputs in one block and can use a lot of memory. The share number of the blocks that will be enumerated to you will take time to process. To improve both the memory footprint of your application as well as its speed consider these ideas:
 
 1. After you are done processing a block do not keep it around in memory. For example do not simply collect all instances of type BitcoinBlockchain.Data.Block in a list. That would consume huge amounts of memory.
 
