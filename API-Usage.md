@@ -26,7 +26,7 @@ Then enumerate over the result of the parsing:
 
 Note that the BitcoinBlockchain library makes certain assumption about how the blockchain files are named. If that is not the case the constructor will throw an exception complaining that the files found on the file system do not conform with certain rules. Basically the blockchain folder must contain files named with the pattern "blkxxxxx.dat", starting from "blk00000.dat" and with no gaps in the numeric section. If for whatever reason is not the case you need to either rename the blockchain files or use a different constructor.
 
-###Parse the blockchain files starting from a certain file
+###Parse the blockchain starting from a certain file
 
 This is useful in scenarios where the application using the BitcoinBlockchain library has an “incremental mode”. Suppose your application already processed the blockchain files in a session. After a while, the last blockchain file accumulates more blocks or maybe one or more new blockchain files are created. You can instantiate a BlockchainParser object and instruct it to parse the blockchain starting from a given file. Typically, in this situation, part of the first block file was already processed in the previous session of your application. You must be aware that enumerating the parsing results will provide you with blocks that you already parsed previously. If that matters for your application you will have to account for it. 
 
