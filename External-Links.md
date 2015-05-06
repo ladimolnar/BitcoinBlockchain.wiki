@@ -13,5 +13,3 @@ A few links about orphan and stale blocks:
 * https://bitcoin.org/en/glossary/orphan-block  
 * https://bitcoin.org/en/glossary/stale-block  
 * http://bitcoin.stackexchange.com/questions/5859/what-are-orphaned-and-stale-blocks
-
-
