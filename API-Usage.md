@@ -24,7 +24,7 @@ Then enumerate over the result of the parsing:
         // Do something with block.  
     }  
 
-Note that the BitcoinBlockchain library makes certain assumption about how the blockchain files are named. If that is not the case the constructor will throw an exception complaining that the files found on the file system do not conform with certain rules. Basically the blockchain folder must contain files named with the pattern "blkxxxxx.dat", starting from "blk00000.dat" and with no gaps in the numeric section. If for whatever reason is not the case you need to either rename the blockchain files or use a different constructor.
+Note that the BitcoinBlockchain library makes certain assumption about how the blockchain files are named. If that is not the case the constructor will throw an exception complaining that the files found on the file system do not conform with certain rules. Basically the blockchain folder must contain files named with the pattern "blkxxxxx.dat", starting from "blk00000.dat" and with no gaps in the numeric section. If for whatever reason that is not the case you need to either rename the blockchain files or use a different constructor.
 
 ###Parse the blockchain starting from a certain file
 
@@ -78,7 +78,7 @@ Then enumerate over the result of the parsing:
 
 ###Stale Blocks
 
-Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, not accounting for stale blocks could lead to incorrect results. The parser has no way to know that a block is stale when it encounters it. It will enumerate it to you and you will have the chance to detect the stale blocks once the parsing of all blocks is complete. 
+Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, not accounting for stale blocks could lead to incorrect results. The parser has no way of knowing that a block is stale when it encounters it. It will enumerate it to you and you will have the chance to detect the stale blocks once the parsing of all blocks is complete. 
 
 More about stale and orphan blocks:  
 * https://bitcoin.org/en/developer-guide#orphan-blocks  
