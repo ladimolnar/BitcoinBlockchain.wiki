@@ -76,6 +76,12 @@ Then enumerate over the result of the parsing:
         // Do something with block.
     }
 
+###Sample code
+
+The sources in the GitHub repository include a very simple sample project: BitcoinBlockchainSample.csproj. The sample is implemented in [BitcoinBlockchainSample\Program.cs](https://github.com/ladimolnar/BitcoinBlockchain/blob/master/Sources/BitcoinBlockchainSample/Program.cs)
+
+A related project that uses BitcoinBlockchain is [BitcoinDatabaseGenerator](https://github.com/ladimolnar/BitcoinDatabaseGenerator). For the portion that uses the parser API see method TransferBlockchainDataAsync in [BitcoinDatabaseGenerator/DatabaseGenerator.cs](https://github.com/ladimolnar/BitcoinDatabaseGenerator/blob/master/Sources/BitcoinDatabaseGenerator/DatabaseGenerator.cs)
+
 ###Stale Blocks
 
 Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, not accounting for stale blocks could lead to incorrect results. The parser has no way of knowing that a block is stale when it encounters it. It will enumerate it to you and you will have the chance to detect the stale blocks once the parsing of all blocks is complete. 
