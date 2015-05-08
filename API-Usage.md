@@ -78,7 +78,7 @@ Then enumerate over the result of the parsing:
 
 ###Sample code
 
-The sources in the GitHub repository include a very simple sample project: BitcoinBlockchainSample.csproj. The sample is implemented in [BitcoinBlockchainSample\Program.cs](https://github.com/ladimolnar/BitcoinBlockchain/blob/master/Sources/BitcoinBlockchainSample/Program.cs)
+The sources in the GitHub repository include a very simple sample project: BitcoinBlockchainSample. The sample is implemented in [BitcoinBlockchainSample\Program.cs](https://github.com/ladimolnar/BitcoinBlockchain/blob/master/Sources/BitcoinBlockchainSample/Program.cs)
 
 ###Stale Blocks
 
