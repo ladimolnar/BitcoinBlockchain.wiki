@@ -1,4 +1,4 @@
-There are a few very simple steps that you need to follow in order to use the BitcoinBlockchain library.
+These are the steps that you need to follow in order to use the BitcoinBlockchain library.
 
 1. Reference the BitcoinBlockchain library in your project. The library is available as a NuGet package. Search for Id: BitcoinBlockchain or visit its NuGet page [here](https://www.nuget.org/packages/BitcoinBlockchain/).
 2. Add include statements with the BitcoinBlockchain namespaces as needed. There are two available namespaces:  
