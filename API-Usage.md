@@ -1,9 +1,23 @@
 #How to use
 
 1. Add the BitcoinBlockchain [NuGet package](https://www.nuget.org/packages/BitcoinBlockchain/) to your project.
-2. Add include statements as needed.
-3. Instantiate a new BlockchainParser.
-4. Invoke BlockchainParser’s method ParseBlockchain and iterate over the result.  
+2. Instantiate a new BlockchainParser.
+3. Invoke BlockchainParser’s method ParseBlockchain and iterate over the result.  
+
+Sample:  
+  
+    using BitcoinBlockchain.Data;  
+    using BitcoinBlockchain.Parser;  
+    
+    ...  
+    
+    string pathToBlockchain = @"C:\Bitcoin\blocks";  
+    IBlockchainParser blockchainParser = new BlockchainParser(pathToBlockchain);  
+    ...  
+    foreach (Block block in blockchainParser.ParseBlockchain())  
+    {  
+        // Do something with block.  
+    }  
 
 All classes in the BitcoinBlockchain namespaces are documented using XAML comments that you can access in Visual Studio.
 
