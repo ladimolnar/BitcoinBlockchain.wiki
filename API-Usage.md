@@ -1,12 +1,10 @@
 #How to use
-These are the steps that you need to follow in order to use the BitcoinBlockchain library.
 
-1. Reference the BitcoinBlockchain library in your project. The library is available as a NuGet package. Search for Id: BitcoinBlockchain or visit its NuGet page [here](https://www.nuget.org/packages/BitcoinBlockchain/).
-2. Add include statements with the BitcoinBlockchain namespaces as needed. There are two available namespaces:  
-   `    using BitcoinBlockchain.Data;`   
-   `    using BitcoinBlockchain.Parser;`
-3. Create a new BlockchainParser instance by using one of its three constructors. 
-4. Invoke BlockchainParser’s method ParseBlockchain. This will return an IEnumerable of “BitcoinBlockchain.Data.Block” instances. Each of these instances will contain data in POCO classes that you can consume. Once enumerated to you the parser will not change the content of those instances.  
+1. Add the BitcoinBlockchain [NuGet package](https://www.nuget.org/packages/BitcoinBlockchain/) to your project.
+2. Add include statements as needed.
+3. Instantiate a new BlockchainParser.
+4. Invoke BlockchainParser’s method ParseBlockchain and iterate over the result.  
+
 All classes in the BitcoinBlockchain namespaces are documented using XAML comments that you can access in Visual Studio.
 
 #Sample code
