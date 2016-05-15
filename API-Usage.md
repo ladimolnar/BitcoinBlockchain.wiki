@@ -1,3 +1,4 @@
+#How to use
 These are the steps that you need to follow in order to use the BitcoinBlockchain library.
 
 1. Reference the BitcoinBlockchain library in your project. The library is available as a NuGet package. Search for Id: BitcoinBlockchain or visit its NuGet page [here](https://www.nuget.org/packages/BitcoinBlockchain/).
@@ -8,13 +9,28 @@ These are the steps that you need to follow in order to use the BitcoinBlockchai
 4. Invoke BlockchainParser’s method ParseBlockchain. This will return an IEnumerable of “BitcoinBlockchain.Data.Block” instances. Each of these instances will contain data in POCO classes that you can consume. Once enumerated to you the parser will not change the content of those instances.  
 All classes in the BitcoinBlockchain namespaces are documented using XAML comments that you can access in Visual Studio.
 
+#Sample code
+
+The sources in the GitHub repository include a very simple sample project: BitcoinBlockchainSample. The sample is implemented in [BitcoinBlockchainSample\Program.cs](https://github.com/ladimolnar/BitcoinBlockchain/blob/master/Sources/BitcoinBlockchainSample/Program.cs)
+
+#Stale Blocks
+
+Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, not accounting for stale blocks could lead to incorrect results. The parser has no way of knowing that a block is stale when it encounters it. It will enumerate it to you and you will have the chance to detect the stale blocks once the parsing of all blocks is complete. 
+
+More about stale and orphan blocks:  
+* https://bitcoin.org/en/developer-guide#orphan-blocks  
+* https://bitcoin.org/en/glossary/stale-block  
+* https://bitcoin.org/en/glossary/orphan-block  
+* http://bitcoin.stackexchange.com/questions/5859/what-are-orphaned-and-stale-blocks
+
+#Usage scenarios 
 Here are three usage scenarios that correspond to the three available constructors of class BlockchainParser.
 
 ###Parse all the blockchain files
 
 Create a new BlockchainParser instance:  
   
-    string pathToBlockchain = @"C:\Users\MyUserName\AppData\Roaming\Bitcoin\blocks";  
+    string pathToBlockchain = @"C:\Bitcoin\blocks";  
     IBlockchainParser blockchainParser = new BlockchainParser(pathToBlockchain);  
 
 Then enumerate over the result of the parsing:  
@@ -76,16 +92,3 @@ Then enumerate over the result of the parsing:
         // Do something with block.
     }
 
-###Sample code
-
-The sources in the GitHub repository include a very simple sample project: BitcoinBlockchainSample. The sample is implemented in [BitcoinBlockchainSample\Program.cs](https://github.com/ladimolnar/BitcoinBlockchain/blob/master/Sources/BitcoinBlockchainSample/Program.cs)
-
-###Stale Blocks
-
-Make sure that you are aware of the concept of stale blocks. Depending on what your processing does, not accounting for stale blocks could lead to incorrect results. The parser has no way of knowing that a block is stale when it encounters it. It will enumerate it to you and you will have the chance to detect the stale blocks once the parsing of all blocks is complete. 
-
-More about stale and orphan blocks:  
-* https://bitcoin.org/en/developer-guide#orphan-blocks  
-* https://bitcoin.org/en/glossary/stale-block  
-* https://bitcoin.org/en/glossary/orphan-block  
-* http://bitcoin.stackexchange.com/questions/5859/what-are-orphaned-and-stale-blocks
